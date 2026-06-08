@@ -1,69 +1,43 @@
-﻿# 🍋 Lemonade App
+# 🍋 Lemonade App
 
-Aplikasi **Lemonade App** adalah aplikasi Android sederhana yang mensimulasikan proses pembuatan limun (lemonade) secara interaktif. Pengguna dapat mengetuk gambar pada layar untuk berpindah melalui setiap tahapan, mulai dari memetik lemon hingga menikmati segelas limun yang siap diminum.
+Lemonade App adalah aplikasi Android interaktif yang mensimulasikan proses pembuatan limun dari memetik lemon hingga menikmati minuman yang telah selesai dibuat. Aplikasi ini dikembangkan menggunakan Kotlin dan Jetpack Compose sebagai bagian dari pembelajaran dasar Android Development.
 
-Aplikasi ini dikembangkan menggunakan **Kotlin** dan **Android Studio** sebagai bagian dari pembelajaran dasar pengembangan aplikasi Android.
+## Fitur
 
----
+- Memetik lemon dari pohon
+- Memeras lemon dengan jumlah sentuhan acak
+- Menikmati limun yang telah dibuat
+- Mengulangi proses pembuatan limun
+- Antarmuka sederhana dan interaktif
 
-## 📱 Fitur Utama
-
-- 🍋 Memetik lemon dari pohon lemon
-- ✋ Memeras lemon dengan jumlah sentuhan acak
-- 🥤 Menikmati limun yang telah dibuat
-- 🔄 Memulai kembali proses pembuatan limun
-- 🎨 Antarmuka sederhana dan mudah digunakan
-- 📲 Interaksi berbasis sentuhan (tap)
-
----
-
-## 🛠️ Teknologi yang Digunakan
+## Teknologi
 
 - Kotlin
 - Android Studio
 - Jetpack Compose
 - Android SDK
-- Material Design
 
----
+## Cara Menjalankan
 
-## 🎯 Cara Kerja Aplikasi
+1. Clone repository.
+2. Buka proyek di Android Studio.
+3. Tunggu proses Gradle Sync selesai.
+4. Jalankan aplikasi pada emulator atau perangkat Android.
+5. Ketuk gambar sesuai instruksi yang muncul di layar.
 
-Aplikasi memiliki empat tahap utama:
+## Alur Aplikasi
 
-### 1. Memetik Lemon
-Pengguna mengetuk gambar pohon lemon untuk mengambil satu buah lemon.
+1. Ketuk pohon lemon untuk memetik lemon.
+2. Ketuk lemon beberapa kali hingga selesai diperas.
+3. Ketuk gelas limun untuk meminumnya.
+4. Ketuk gelas kosong untuk memulai kembali.
 
-### 2. Memeras Lemon
-Pengguna mengetuk lemon beberapa kali hingga sari lemon berhasil diperas. Jumlah ketukan yang diperlukan ditentukan secara acak.
 
-### 3. Meminum Limun
-Setelah proses pemerasan selesai, pengguna dapat mengetuk gelas limun untuk meminumnya.
+## Pengembang
 
-### 4. Memulai Kembali
-Pengguna mengetuk gelas kosong untuk kembali ke tahap pertama dan membuat limun baru.
+Abinaya Azhar Probo Kusumo  
+Teknik Informatika - Universitas Darussalam Gontor
 
----
+## Lisensi
 
-## 📂 Struktur Proyek
-
-```text
-app/
-├── src/
-│   ├── main/
-│   │   ├── java/
-│   │   │   └── MainActivity.kt
-│   │   ├── res/
-│   │   │   ├── drawable/
-│   │   │   ├── values/
-│   │   │   └── mipmap/
-│   │   └── AndroidManifest.xml
-│   └── test/
-└── build.gradle
-🚀 Cara Menjalankan
-Clone repository:
-git clone https://github.com/username/lemonade-app.git
-Buka proyek menggunakan Android Studio.
-Tunggu hingga proses Gradle Sync selesai.
-Jalankan aplikasi pada emulator atau perangkat Android.
-Ketuk gambar yang tampil pada layar untuk berinteraksi dengan aplikasi.
+Proyek ini dibuat untuk tujuan pembelajaran Android Development.
